@@ -298,7 +298,7 @@ REPL должен поддерживать работу в двух режима
 А ещё:
 
 - `.gitlab-ci.yml` &mdash; Основной CI-скрипт для запуска сборки, unit- и интеграционных тестов. Вы можете его дополнять при необходимости (см. документацию GitLab CI).
-- `ci-extra` &mdash; Вспомогательные скрипты, использующиеся в `cpp.yml`.
+- `ci-extra` &mdash; Вспомогательные скрипты, использующиеся в `.gitlab-ci.yml`.
 - `cmake` &mdash; CMake-скрипты, задающие различные опции сборки.
 - `integration-tests` &mdash; Интеграционные тесты для `app`. Написаны на Python. Пример запуска можно найти в [ci-extra/run-integration-tests.sh](ci-extra/run-integration-tests.sh) (требуется `pytest`).
 
