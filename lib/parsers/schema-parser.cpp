@@ -23,8 +23,7 @@ constexpr parser
       nterms(list),
       rules(
           list(number) >= to_int,
-          list(list, ',', number) >=
-              [](int sum, char, const auto& n) {
-                return sum + to_int(n);
-              }
+          list(list, ',', number) >= [](int sum, char, const auto& n) {
+            return sum + to_int(n);
+          }
       ));
