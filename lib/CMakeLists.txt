@@ -1,11 +1,16 @@
 add_library(repl-lib)
 
-# Add sources
 target_sources(repl-lib
-    PUBLIC FILE_SET HEADERS FILES
+        PUBLIC FILE_SET HEADERS FILES
         "example.h"
-    PRIVATE
+        PRIVATE
         "example.cpp"
 )
 
+target_include_directories(repl-lib
+        PUBLIC
+        ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+add_subdirectory(parsers)
 add_subdirectory(rpc)
