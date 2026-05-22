@@ -10,4 +10,8 @@ target_sources(repl-app
 ct_set_compiler_warnings(repl-app)
 
 # Link with repl libs
-target_link_libraries(repl-app PRIVATE repl-lib repl-rpc-lib)
+target_link_libraries(repl-app PRIVATE
+        repl-lib
+        repl-parsers-lib
+        CLI11::CLI11
+)

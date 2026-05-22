@@ -1,3 +1,6 @@
 add_subdirectory(gtest)
 add_subdirectory(httplib)
 add_subdirectory(ctpg)
+add_subdirectory(xxhash)
+add_subdirectory(cli)
+add_subdirectory(replxx)

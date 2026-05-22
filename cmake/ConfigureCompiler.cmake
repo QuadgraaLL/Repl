@@ -43,6 +43,13 @@ function(ct_configure_compiler)
         if(is_gcc OR is_clang)
             list(APPEND compiler_options -fsanitize=undefined,address)
             list(APPEND linker_options -fsanitize=undefined,address)
+
+            if (is_gcc)
+                list(APPEND compiler_options
+                    -fno-sanitize=null,nonnull-attribute,returns-nonnull-attribute
+                )
+            endif()
+
             list(APPEND compiler_options
                 -fno-sanitize-recover=all
                 -fno-optimize-sibling-calls
